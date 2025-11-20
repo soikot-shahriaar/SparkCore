@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SparkCore - Innovate. Create. Dominate.</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-dark text-white">
+    <!-- Header -->
+    <header id="header" class="fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <span class="fw-bold neon-text">SparkCore</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#hero">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#solutions">Solutions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="d-flex align-items-center justify-content-center">
+        <div class="container text-center">
+            <h1 class="display-3 fw-bold mb-4">Power Your Digital <span class="neon-text">Future</span></h1>
+            <p class="lead mb-5">Revolutionary tech solutions that transform how businesses connect with customers.</p>
+            <button class="btn btn-glow px-4 py-2 fw-bold">Get Started</button>
+        </div>
+    </section>
+
+    <!-- Services Section (What We Offer) -->
+    <section id="services" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">What We <span class="neon-text">Offer</span></h2>
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-md-4">
+                    <div class="service-box text-center p-4">
+                        <div class="icon-box mb-4">
+                            <i class="bi bi-cpu neon-icon"></i>
+                        </div>
+                        <h5>AI-Powered Analytics</h5>
+                        <p>Advanced data insights that drive strategic business decisions.</p>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="col-md-4">
+                    <div class="service-box text-center p-4">
+                        <div class="icon-box mb-4">
+                            <i class="bi bi-shield-lock neon-icon"></i>
+                        </div>
+                        <h5>Enterprise Security</h5>
+                        <p>Cutting-edge protection for your sensitive business data.</p>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="col-md-4">
+                    <div class="service-box text-center p-4">
+                        <div class="icon-box mb-4">
+                            <i class="bi bi-lightning neon-icon"></i>
+                        </div>
+                        <h5>Cloud Solutions</h5>
+                        <p>Scalable infrastructure that grows with your business needs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">About <span class="neon-text">Us</span></h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <p class="about-text">
+                        At SparkCore, we're a team of passionate innovators dedicated to creating cutting-edge technology solutions. Founded in 2021, we've rapidly grown into a dynamic force in the tech industry, helping businesses of all sizes navigate the digital landscape with confidence and vision. Our expertise spans across AI, cloud computing, and enterprise security.
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="images/about-us.jpg" alt="Team at Work" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="py-5 bg-gradient">
+        <div class="container">
+            <h2 class="text-center mb-5">Our <span class="neon-text">Solutions</span></h2>
+            <div class="row">
+                <div class="col-lg-5 col-md-6 mb-4 mb-lg-0 mx-auto">
+                    <div class="solutions-image">
+                        <img src="images/solutions.jpg" alt="Tech Solutions" class="img-fluid rounded">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="accordion" id="solutionsAccordion">
+                        <!-- Solution Item 1 -->
+                        <div class="accordion-item bg-transparent">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white" type="button" data-bs-toggle="collapse" data-bs-target="#solution1">
+                                    <i class="bi bi-graph-up me-2 neon-icon-sm"></i> Business Intelligence
+                                </button>
+                            </h3>
+                            <div id="solution1" class="accordion-collapse collapse" data-bs-parent="#solutionsAccordion">
+                                <div class="accordion-body">
+                                    Our BI solutions transform raw data into actionable insights. We help you visualize trends, track KPIs, and make data-driven decisions that drive growth and efficiency across your organization.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Solution Item 2 -->
+                        <div class="accordion-item bg-transparent">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white" type="button" data-bs-toggle="collapse" data-bs-target="#solution2">
+                                    <i class="bi bi-cloud-check me-2 neon-icon-sm"></i> Cloud Migration
+                                </button>
+                            </h3>
+                            <div id="solution2" class="accordion-collapse collapse" data-bs-parent="#solutionsAccordion">
+                                <div class="accordion-body">
+                                    Seamlessly transition your infrastructure to the cloud with our expert migration services. We ensure minimal disruption while maximizing the benefits of scalability, cost-efficiency, and enhanced security.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Solution Item 3 -->
+                        <div class="accordion-item bg-transparent">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white" type="button" data-bs-toggle="collapse" data-bs-target="#solution3">
+                                    <i class="bi bi-robot me-2 neon-icon-sm"></i> AI Implementation
+                                </button>
+                            </h3>
+                            <div id="solution3" class="accordion-collapse collapse" data-bs-parent="#solutionsAccordion">
+                                <div class="accordion-body">
+                                    Harness the power of artificial intelligence to automate processes, gain deeper customer insights, and create personalized experiences. Our AI solutions are tailored to your specific business needs and objectives.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Solution Item 4 -->
+                        <div class="accordion-item bg-transparent">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white" type="button" data-bs-toggle="collapse" data-bs-target="#solution4">
+                                    <i class="bi bi-shield-check me-2 neon-icon-sm"></i> Cybersecurity
+                                </button>
+                            </h3>
+                            <div id="solution4" class="accordion-collapse collapse" data-bs-parent="#solutionsAccordion">
+                                <div class="accordion-body">
+                                    Protect your digital assets with our comprehensive cybersecurity solutions. We offer threat detection, vulnerability assessments, and security strategies that safeguard your business from evolving cyber threats.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Our <span class="neon-text">Team</span></h2>
+            <div class="row g-4 justify-content-center">
+                <!-- Team Member 1 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="team-member text-center">
+                        <div class="member-img mb-3">
+                            <img src="images/team/team1.jpg" alt="Team Member" class="img-fluid rounded-circle team-img">
+                        </div>
+                        <h5 class="mb-1">Alex Morgan</h5>
+                        <p class="text-secondary fw-semibold small mb-2">Chief Technology Officer</p>
+                        <p class="small">15+ years experience in AI and machine learning solutions for enterprise clients.</p>
+                        <div class="social-links-sm">
+                            <a href="#" class="social-icon-sm"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="social-icon-sm"><i class="bi bi-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Team Member 2 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="team-member text-center">
+                        <div class="member-img mb-3">
+                            <img src="images/team/team2.jpg" alt="Team Member" class="img-fluid rounded-circle team-img">
+                        </div>
+                        <h5 class="mb-1">Samantha Chen</h5>
+                        <p class="text-secondary fw-semibold small mb-2">Head of Security</p>
+                        <p class="small">Cybersecurity expert with background in financial and healthcare security systems.</p>
+                        <div class="social-links-sm">
+                            <a href="#" class="social-icon-sm"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="social-icon-sm"><i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Team Member 3 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="team-member text-center">
+                        <div class="member-img mb-3">
+                            <img src="images/team/team3.jpg" alt="Team Member" class="img-fluid rounded-circle team-img">
+                        </div>
+                        <h5 class="mb-1">Marcus Johnson</h5>
+                        <p class="text-secondary fw-semibold  small mb-2">Cloud Solutions Architect</p>
+                        <p class="small">Specialist in designing scalable cloud infrastructure for growing enterprises.</p>
+                        <div class="social-links-sm">
+                            <a href="#" class="social-icon-sm"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="social-icon-sm"><i class="bi bi-medium"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Get in <span class="neon-text">Touch</span></h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-md-10">
+                    <form class="contact-form p-4">
+                        <div class="row g-3">
+                            <div class="col-md-6 col-sm-12">
+                                <input type="text" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="col-md-6 col-sm-12">
+                                <input type="email" class="form-control" placeholder="Your Email" required>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-glow px-4 py-2">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Column 1 - Company Info -->
+                <div class="col-lg-3 col-md-6 col-sm-12 mb-4 mb-lg-0">
+                    <h4 class="mb-4">SparkCore</h4>
+                    <p>123 Tech Avenue, Silicon Valley<br>CA 94043, USA</p>
+                    <p>info@sparkcore.tech<br>+1 (555) 123-4567</p>
+                </div>
+                
+                <!-- Column 2 - Quick Links -->
+                <div class="col-lg-3 col-md-6 col-sm-12 mb-4 mb-lg-0">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#solutions">Solutions</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3 - Services -->
+                <div class="col-lg-3 col-md-6 col-sm-12 mb-4 mb-lg-0">
+                    <h5 class="mb-3">Our Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">AI Analytics</a></li>
+                        <li><a href="#">Cloud Solutions</a></li>
+                        <li><a href="#">Enterprise Security</a></li>
+                        <li><a href="#">Digital Transformation</a></li>
+                        <li><a href="#">IT Consulting</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 4 - Connect -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <h5 class="mb-3">Connect With Us</h5>
+                    <div class="social-links mb-4">
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                    <p class="small">Subscribe to our newsletter for the latest updates and insights.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Your Email">
+                        <button class="btn btn-glow" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar py-3">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-12 mb-2 mb-lg-0">
+                    <div>
+                        <span>© 2025 SparkCore</span>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12 text-lg-end">
+                    <span class="text-white">Developed by </span>
+                    <a href="https://rivertheme.com" class="fw-semibold text-decoration-none" target="_blank" rel="noopener">RiverTheme</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html> 
